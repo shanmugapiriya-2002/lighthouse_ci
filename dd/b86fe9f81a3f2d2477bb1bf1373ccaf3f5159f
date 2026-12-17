@@ -1,0 +1,79 @@
+app/globals.css
+  s_d6f4962c0c6fa5::t_6bf6b158283992 3-4,7-13,16-17,21-31
+components/product-art.tsx
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-116
+lighthouserc.cjs
+  h_c33f5cf6d23190 1-31
+app/not-found.tsx
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-18
+app/checkout/checkout-view.tsx
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-143
+app/products/[slug]/page.tsx
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-70
+app/layout.tsx
+  s_d6f4962c0c6fa5::t_6bf6b158283992 2-4,13-15,20-46
+app/page.tsx
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-7,11-15,17-19,21-23,25-26,28-41
+lib/cart.ts
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-94
+components/cart-link.tsx
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-28
+app/cart/cart-view.tsx
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-57
+components/quantity-control.tsx
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-64
+lib/pricing.ts
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-34
+components/product-grid.tsx
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-54
+.github/workflows/ci.yml
+  h_c33f5cf6d23190 1-30
+components/order-totals.tsx
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-31
+app/cart/page.tsx
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-16
+app/checkout/page.tsx
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-11
+components/empty-cart.tsx
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-15
+lib/products.ts
+  s_d6f4962c0c6fa5::t_6bf6b158283992 1-102,104-110
+  s_d6f4962c0c6fa5::t_c6189258d8e974 103
+.lighthouseci/assertion-results.json
+  h_c33f5cf6d23190 1
+.lighthouseci/lhr-1797507927522-316916.html
+  h_c33f5cf6d23190 1-2951
+.lighthouseci/lhr-1797507927522-316916.json
+  h_c33f5cf6d23190 1-9394
+lighthouse-reports/127_0_0_1--2026_12_17_11_45_22.report.html
+  h_c33f5cf6d23190 1-2951
+lighthouse-reports/127_0_0_1--2026_12_17_11_45_22.report.json
+  h_c33f5cf6d23190 1
+lighthouse-reports/manifest.json
+  h_c33f5cf6d23190 1-15
+package-lock.json
+  h_c33f5cf6d23190 16,421-444,1060-1098,1180-1221,1641-1852,2776-2789,2813-2822,2840-2908,2936-2942,3086-3098,3116-3126,3173-3197,3206-3269,3330-3364,3429-3438,3459-3554,3561-3656,3664-3706,3714-3730,3746-3752,3767-3776,3849-3858,3866-3878,3897-3906,3925-3963,3974-3980,3994-4025,4041-4047,4062-4075,4090-4103,4313-4319,4333-4354,4732-4745,4759-4839,4841-4843,4846-4849,4851,4914-4939,4963-4998,5051-5070,5135-5157,5228-5242,5319-5328,5437-5531,5542-5548,5559-5592,5608-5638,5797-5812,5855-5864,5898-5907,5980-5992,6073-6085,6132-6144,6187-6203,6211-6233,6334-6560,6850-6873,6907-6913,6924-6943,6954-6963,6978-7033,7061-7077,7085-7091,7134-7153,7360-7420,7436-7460,7514-7570,7598-7604,7684-7759,7770-7794,7815-7831,7853-7888,7917-7931,7976-7992,8027-8040,8052-8071,8096-8105,8126-8146,8182-8188,8205-8269,8319-8325,8482-8544,8556-8570,8578-8587,8602-8633,8748-8760,8771-8787,8811-8823,8837-8849,8871-8884,8933-8949,8963-8982,9026-9027,9042-9068,9146-9152,9217-9226,9304-9354,9438-9444,9477-9533,9541-9644
+package.json
+  h_c33f5cf6d23190 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ddb86fe9f81a3f2d2477bb1bf1373ccaf3f5159f",
+  "prompts": {},
+  "humans": {
+    "h_c33f5cf6d23190": {
+      "author": "shanmugapiriya-2002 <shanmugapiriya@krylox.ai>"
+    }
+  },
+  "sessions": {
+    "s_d6f4962c0c6fa5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d58060c9-4dcf-4eb0-8649-a26691ec3ff3",
+        "model": "unknown"
+      },
+      "human_author": "shanmugapiriya-2002 <shanmugapiriya@krylox.ai>"
+    }
+  }
+}
