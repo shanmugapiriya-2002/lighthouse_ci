@@ -1,0 +1,16 @@
+.github/workflows/ci.yml
+  h_c33f5cf6d23190 31-38
+lighthouserc.cjs
+  h_c33f5cf6d23190 11-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a6e0a296458d2a2c1d8abe1686fa706346968056",
+  "prompts": {},
+  "humans": {
+    "h_c33f5cf6d23190": {
+      "author": "shanmugapiriya-2002 <shanmugapiriya@krylox.ai>"
+    }
+  }
+}
