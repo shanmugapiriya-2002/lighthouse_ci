@@ -1,0 +1,28 @@
+app/cart/cart-view.tsx
+  s_1263ade4dd92a0::t_ba4c92302fcefa 22
+components/product-art.tsx
+  s_1263ade4dd92a0::t_ba4c92302fcefa 1,4-15,115,119-120,122-140
+app/products/[slug]/page.tsx
+  s_1263ade4dd92a0::t_ba4c92302fcefa 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "adf6de101158980ffa0a337656ffbcc62e6dab4d",
+  "prompts": {},
+  "humans": {
+    "h_c33f5cf6d23190": {
+      "author": "shanmugapiriya-2002 <shanmugapiriya@krylox.ai>"
+    }
+  },
+  "sessions": {
+    "s_1263ade4dd92a0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "594a7219-8c1e-4ea6-a2cc-8fbd4f6d3eee",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "shanmugapiriya-2002 <shanmugapiriya@krylox.ai>"
+    }
+  }
+}
