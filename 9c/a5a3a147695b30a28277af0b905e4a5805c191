@@ -1,0 +1,16 @@
+lighthouserc.cjs
+  h_c33f5cf6d23190 4
+lighthouse_ci.md
+  h_c33f5cf6d23190 1-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9ca5a3a147695b30a28277af0b905e4a5805c191",
+  "prompts": {},
+  "humans": {
+    "h_c33f5cf6d23190": {
+      "author": "shanmugapiriya-2002 <shanmugapiriya@krylox.ai>"
+    }
+  }
+}
