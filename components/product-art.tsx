@@ -1,5 +1,18 @@
+import Image, { type StaticImageData } from "next/image";
 import type { ReactNode } from "react";
 import type { Product } from "@/lib/products";
+import brassDavaraSet from "@/app/assests/kitchenProd1.jpeg";
+import clayCookingPot from "@/app/assests/kitchenProd2.png";
+import neemSpoonSet from "@/app/assests/kitchenProd3.jpg";
+import brassOilLamp from "@/app/assests/kitchenProd4.jpeg";
+
+/** Real product photos. Products without one fall back to the SVG drawing. */
+const photos: Record<string, StaticImageData> = {
+  "brass-davara-set": brassDavaraSet,
+  "clay-cooking-pot": clayCookingPot,
+  "neem-spoon-set": neemSpoonSet,
+  "brass-oil-lamp": brassOilLamp,
+};
 
 const BRASS = "#c98a1b";
 const BRASS_DARK = "#96620c";
@@ -99,10 +112,32 @@ const drawings: Record<string, ReactNode> = {
 export function ProductArt({
   product,
   className = "",
+  sizes = "(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw",
 }: {
   product: Pick<Product, "slug" | "tint">;
   className?: string;
+  /** Rendered width hint for the photo, so the browser picks a small file. */
+  sizes?: string;
 }) {
+  const photo = photos[product.slug];
+  if (photo) {
+    return (
+      <div
+        className={`relative overflow-hidden ${className}`}
+        style={{ backgroundColor: product.tint }}
+      >
+        <Image
+          src={photo}
+          alt=""
+          fill
+          sizes={sizes}
+          placeholder="blur"
+          className="object-cover"
+        />
+      </div>
+    );
+  }
+
   return (
     <svg
       viewBox="0 0 200 200"

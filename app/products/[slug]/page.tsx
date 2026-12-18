@@ -39,7 +39,7 @@ async function ProductDetails({ params }: Pick<Props, "params">) {
 
   return (
     <article className="mt-4 grid gap-8 md:grid-cols-2 md:gap-14">
-      <ProductArt product={product} className="aspect-square w-full rounded-lg" />
+      <ProductArt product={product} sizes="(min-width: 768px) 50vw, 100vw" className="aspect-square w-full rounded-lg" />
       <div className="md:py-6">
         <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{product.name}</h1>
         <p className="mt-3 text-2xl font-semibold tabular-nums">{formatPrice(product.price)}</p>
