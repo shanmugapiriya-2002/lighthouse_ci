@@ -8,7 +8,10 @@ module.exports = {
 
       startServerReadyPattern: "Ready",
 
-      numberOfRuns: 1,
+      numberOfRuns: 3,
+      settings: {
+        preset: "desktop",
+      },
     },
 
     upload: {
