@@ -19,7 +19,7 @@ export function CartView() {
       <ul className="divide-y divide-line border-y border-line">
         {lines.map(({ product, quantity }) => (
           <li key={product.slug} className="flex gap-4 py-5">
-            <ProductArt product={product} className="size-20 shrink-0 rounded-md sm:size-24" />
+            <ProductArt product={product} sizes="96px" className="size-20 shrink-0 rounded-md sm:size-24" />
             <div className="flex min-w-0 flex-1 flex-wrap items-center justify-between gap-x-6 gap-y-3">
               <div className="min-w-40 flex-1">
                 <Link
